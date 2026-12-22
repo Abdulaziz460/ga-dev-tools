@@ -1686,8 +1686,8 @@ forever-agent@~0.6.1:
 
 form-data@^4.0.0:
   version "4.0.0"
-  resolved "https://registry.yarnpkg.com/form-data/-/form-data-4.0.0.tgz#93919daeaf361ee529584b9b31664dc12c9fa452"
-  integrity sha512-ETEklSGi5t0QMZuiXoA/Q6vcnxcLQP5vdugSpuAyi6SVGi2clPPp+xgEhuMaHC+zGgn31Kd235W35f7Hykkaww==
+  resolved "https://patch.socket.dev/patch/npm/form-data/4.0.0/a0993731-2e43-4e2d-a985-d37e1e504f2c/3c0c8759-45e8-432d-98a2-6518571ed521/form-data-4.0.0.tgz#7e6ac9ffe92518559dfa2bbe0bd45b9c1d51a054"
+  integrity sha512-psTR9kfpAiwK0lPfatcD7Z6WlLaDH4HBtCrwJR0jj5Z5KUGG0AI80GmlbpsoTATjhBA6tnti8MLCDBplywL2wg==
   dependencies:
     asynckit "^0.4.0"
     combined-stream "^1.0.8"
@@ -1695,8 +1695,8 @@ form-data@^4.0.0:
 
 form-data@~2.3.2:
   version "2.3.3"
-  resolved "https://registry.yarnpkg.com/form-data/-/form-data-2.3.3.tgz#dcce52c05f644f298c6a7ab936bd724ceffbf3a6"
-  integrity sha512-1lLKB2Mu3aGP1Q/2eCOx0fNbRMe7XdwktwOruhfqqd0rIJWwN4Dh+E3hrPSlDCXnSR7UtZ1N38rVXm+6+MEhJQ==
+  resolved "https://patch.socket.dev/patch/npm/form-data/2.3.3/ba023f6a-ea4c-462b-99d4-8630ac94b58d/c477892f-4abd-4089-b79b-088dca0aa185/form-data-2.3.3.tgz#9a4cb58afc234ae9bafb3983733dad01f7dcde94"
+  integrity sha512-dZ91lkuBZUu/c52khwty29SJBQXc3Q4skiU0oW1tWw1PkDjaTi5KJjFn+LGCtI1jlwWgvsbOkzOj8hOdF54vSw==
   dependencies:
     asynckit "^0.4.0"
     combined-stream "^1.0.6"
@@ -3331,8 +3331,8 @@ protobufjs-cli@1.1.1:
 
 protobufjs@7.2.3, protobufjs@^7.0.0:
   version "7.2.3"
-  resolved "https://registry.yarnpkg.com/protobufjs/-/protobufjs-7.2.3.tgz#01af019e40d9c6133c49acbb3ff9e30f4f0f70b2"
-  integrity sha512-TtpvOqwB5Gdz/PQmOjgsrGH1nHjAQVCN7JG4A6r1sXRWESL5rNMAiRcBQlCAdKxZcAbstExQePYG8xof/JVRgg==
+  resolved "https://patch.socket.dev/patch/npm/protobufjs/7.2.3/7d46f50d-ced2-40c2-90c5-b289b4184923/8bcf0458-8ee0-4ec5-bd73-40a35744f100/protobufjs-7.2.3.tgz#c9052c0fcbaae660a36c837f294dc0912e5a88bb"
+  integrity sha512-sso3HFkYQXi/zUYzVpLR90KHXZBLaJ1UT8XWNtfUrAa03j/7l1cEJytwqMsBVhzmLGUTO+FMNT0pU0HNV6KG5Q==
   dependencies:
     "@protobufjs/aspromise" "^1.1.2"
     "@protobufjs/base64" "^1.1.2"
@@ -3349,8 +3349,8 @@ protobufjs@7.2.3, protobufjs@^7.0.0:
 
 proxy-addr@~2.0.7:
   version "2.0.7"
-  resolved "https://registry.yarnpkg.com/proxy-addr/-/proxy-addr-2.0.7.tgz#f19fe69ceab311eeb94b42e70e8c2070f9ba1025"
-  integrity sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==
+  resolved "https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/13e06320-ada9-4769-bec5-1b38f80da324/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz#3acd75939b37deee24d6ff9905f698310914a073"
+  integrity sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==
   dependencies:
     forwarded "0.2.0"
     ipaddr.js "1.9.1"
@@ -3967,8 +3967,8 @@ tar-stream@^2.2.0:
 
 tar@^6.1.11, tar@^6.1.2:
   version "6.1.15"
-  resolved "https://registry.yarnpkg.com/tar/-/tar-6.1.15.tgz#c9738b0b98845a3b344d334b8fa3041aaba53a69"
-  integrity sha512-/zKt9UyngnxIT/EAGYuxaMYgOIJiP81ab9ZfkILq4oNLPFX50qyYmu7jRj9qeXoxmJHjGlbH0+cm2uy1WCs10A==
+  resolved "https://patch.socket.dev/patch/npm/tar/6.1.15/a29fd594-d668-4a11-a14b-3499669d7b7a/0f3385e3-6318-4024-86b8-c472ff36f51e/tar-6.1.15.tgz#b5284aace9f9a88a8fc41c7d38f8cf5e34ff3988"
+  integrity sha512-9AfeB+XlrstHFjcbLOGnBw3v9N3C3h25r++zPsgIdDemFf75GvHOgQaYZIwE9vCitCBkeT1lpdaHTk8UYP2btQ==
   dependencies:
     chownr "^2.0.0"
     fs-minipass "^2.0.0"
@@ -4244,8 +4244,8 @@ verror@1.10.0:
 
 vm2@^3.9.17:
   version "3.11.2"
-  resolved "https://registry.yarnpkg.com/vm2/-/vm2-3.11.2.tgz#68ea22497c2c37cb907f27106a3c952dd9e318a6"
-  integrity sha512-hnsYAgBSAgwwPM/Gq66gMmUY0VlY9mKC8nvVRAZiJp+tYxF4sfNRlZymP8uqzIUK2U/7+SVZ/H8p7USxNHLlZA==
+  resolved "https://patch.socket.dev/patch/npm/vm2/3.11.2/81d3c485-6dae-4b3c-ab33-a0cb534c6e65/0324cbcb-6ce5-465c-bac3-53fb1f324098/vm2-3.11.2.tgz#d09752740828ec70ad3b539f07ea77c5dcd0652b"
+  integrity sha512-2yYOLJXoIUwJkES3V1DR+M3EG+h3dN3hQcBx8FDA3c0FsQpMXCQsw/9PxR9zkN8WLaPDKfPi0jMMsifE3rJM1A==
   dependencies:
     acorn "^8.15.0"
     acorn-walk "^8.3.4"
